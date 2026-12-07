@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/raw/*.csv
+data/processed/
+data/quarantine/
+data/benchmark/
+spark-warehouse/
+metastore_db/
+derby.log
+.DS_Store
