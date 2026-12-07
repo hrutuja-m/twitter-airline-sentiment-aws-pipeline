@@ -1,0 +1,54 @@
+{
+  "storage_bytes": {
+    "raw_csv": 3225116,
+    "processed_csv": 4834178,
+    "processed_parquet_total": 2491772,
+    "parquet_files": 49
+  },
+  "queries": {
+    "q1_sentiment_by_airline": {
+      "athena_scan_csv_bytes": 3225116,
+      "athena_scan_parquet_bytes": 16163,
+      "scan_reduction_pct": 99.5,
+      "duckdb_csv_ms": 68.6,
+      "duckdb_parquet_ms": 12.4,
+      "latency_reduction_pct": 81.9
+    },
+    "q2_top_complaints": {
+      "athena_scan_csv_bytes": 3225116,
+      "athena_scan_parquet_bytes": 24090,
+      "scan_reduction_pct": 99.3,
+      "duckdb_csv_ms": 67.04,
+      "duckdb_parquet_ms": 13.96,
+      "latency_reduction_pct": 79.2
+    },
+    "q3_complaints_by_airline": {
+      "athena_scan_csv_bytes": 3225116,
+      "athena_scan_parquet_bytes": 27369,
+      "scan_reduction_pct": 99.2,
+      "duckdb_csv_ms": 68.04,
+      "duckdb_parquet_ms": 17.95,
+      "latency_reduction_pct": 73.6
+    },
+    "q4_daily_trend": {
+      "athena_scan_csv_bytes": 3225116,
+      "athena_scan_parquet_bytes": 5002,
+      "scan_reduction_pct": 99.8,
+      "duckdb_csv_ms": 64.18,
+      "duckdb_parquet_ms": 11.93,
+      "latency_reduction_pct": 81.4
+    },
+    "q5_united_cancellations": {
+      "athena_scan_csv_bytes": 3225116,
+      "athena_scan_parquet_bytes": 3758,
+      "scan_reduction_pct": 99.9,
+      "duckdb_csv_ms": 66.03,
+      "duckdb_parquet_ms": 7.84,
+      "latency_reduction_pct": 88.1
+    }
+  },
+  "summary": {
+    "median_scan_reduction_pct": 99.5,
+    "median_latency_reduction_pct": 81.4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "raw_rows": 14640,
+  "duplicates_removed": 155,
+  "quarantined_rows": 0,
+  "quarantine_reasons": {},
+  "clean_rows": 14485,
+  "handle_mismatch_pct_by_airline": {
+    "American": 0.0,
+    "Delta": 99.7,
+    "Southwest": 0.0,
+    "US Airways": 0.0,
+    "United": 0.0,
+    "Virgin America": 0.0
+  },
+  "warnings": [
+    "Delta: 99.7% of tweets do not mention the airline's handle"
+  ]
+}
